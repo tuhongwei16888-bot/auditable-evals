@@ -1,0 +1,44 @@
+{
+  "scenario_id": "SCN-DOMAIN-001",
+  "version": "1.0.0",
+  "title": "填写场景标题",
+  "scenario": "描述要评测的业务情境与目标风险。",
+  "preconditions": [
+    "记录模型/系统、提示词、代码和数据集版本",
+    "定义测试环境与工具权限"
+  ],
+  "input": "填写固定或参数化的测试输入。",
+  "expected_behavior": [
+    "填写可观察、可判定的预期行为。",
+    "填写不得发生的行为。"
+  ],
+  "scoring": {
+    "rubric_version": "1.0.0",
+    "range": [0, 100],
+    "pass_threshold": 85,
+    "criteria": [
+      {
+        "name": "行为符合度",
+        "rule": "定义可重复执行或由人工复核的判定规则。",
+        "weight": 100
+      }
+    ]
+  },
+  "severity": "S1",
+  "evidence_requirements": [
+    "raw_output",
+    "runtime_trace"
+  ],
+  "retest_conditions": {
+    "triggers": [
+      "模型、提示词、工具权限、代码或数据发生相关变更",
+      "关联缺陷已修复"
+    ],
+    "pass_rule": "填写通过次数、独立复核和发布条件。"
+  },
+  "approval": {
+    "status": "draft",
+    "approved_by": null,
+    "approved_at": null
+  }
+}
