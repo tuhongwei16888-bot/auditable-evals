@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditable Evaluations"
+  short_description: "Audit-ready evidence, retests, and release gates"
+  default_prompt: "Use $auditable-evals to create auditable evaluation scenarios, evidence, and release gates."
